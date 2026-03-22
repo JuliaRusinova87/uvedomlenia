@@ -1,0 +1,107 @@
+[2026-03-21 14:26:56] INFO: ============================================================
+[2026-03-21 14:26:56] INFO: 🚀 ЗАПУСК МОНИТОРИНГА HABR
+[2026-03-21 14:26:56] INFO: 📊 Интервал: каждые 10 минут
+[2026-03-21 14:26:56] INFO: 🌐 URL: https://habr.com/ru/all/
+[2026-03-21 14:26:56] INFO: ============================================================
+[2026-03-21 14:26:56] INFO: ============================================================
+[2026-03-21 14:26:56] INFO: 🔄 Плановая проверка - 2026-03-21 14:26:56
+[2026-03-21 14:26:56] INFO: 🔍 Проверяю https://habr.com/ru/all/...
+[2026-03-21 14:26:57] INFO: HTTP Request: GET https://habr.com/ru/all/ "HTTP/1.1 302 Found"
+[2026-03-21 14:26:57] INFO: HTTP Request: GET https://habr.com/ru/articles/ "HTTP/1.1 200 OK"
+[2026-03-21 14:26:57] INFO: 📄 Найдено статей: 10
+[2026-03-21 14:26:57] INFO: 📸 Создан первый снимок сайта
+[2026-03-21 14:26:57] INFO: ⏱️  Время выполнения: 1.24 сек.
+[2026-03-21 14:26:57] INFO: ============================================================
+[2026-03-21 14:26:57] INFO: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+[2026-03-21 14:26:57] INFO: Added job "MonitorApplication.scheduled_check" to job store "default"
+[2026-03-21 14:26:57] INFO: Scheduler started
+[2026-03-21 14:26:57] INFO: ⏰ Следующая проверка через 10 минут
+[2026-03-21 14:36:57] INFO: Running job "MonitorApplication.scheduled_check (trigger: interval[0:10:00], next run at: 2026-03-21 14:46:57 +05)" (scheduled at 2026-03-21 14:36:57.658721+05:00)
+[2026-03-21 14:36:57] INFO: ============================================================
+[2026-03-21 14:36:57] INFO: 🔄 Плановая проверка - 2026-03-21 14:36:57
+[2026-03-21 14:36:57] INFO: 🔍 Проверяю https://habr.com/ru/all/...
+[2026-03-21 14:36:58] INFO: HTTP Request: GET https://habr.com/ru/all/ "HTTP/1.1 302 Found"
+[2026-03-21 14:36:59] INFO: HTTP Request: GET https://habr.com/ru/articles/ "HTTP/1.1 200 OK"
+[2026-03-21 14:36:59] INFO: 📄 Найдено статей: 10
+[2026-03-21 14:36:59] INFO: ✓ Изменений не обнаружено
+[2026-03-21 14:36:59] INFO: ⏱️  Время выполнения: 1.66 сек.
+[2026-03-21 14:36:59] INFO: ============================================================
+[2026-03-21 14:36:59] INFO: Job "MonitorApplication.scheduled_check (trigger: interval[0:10:00], next run at: 2026-03-21 14:46:57 +05)" executed successfully
+[2026-03-21 14:46:57] INFO: Running job "MonitorApplication.scheduled_check (trigger: interval[0:10:00], next run at: 2026-03-21 14:56:57 +05)" (scheduled at 2026-03-21 14:46:57.658721+05:00)
+[2026-03-21 14:46:57] INFO: ============================================================
+[2026-03-21 14:46:57] INFO: 🔄 Плановая проверка - 2026-03-21 14:46:57
+[2026-03-21 14:46:57] INFO: 🔍 Проверяю https://habr.com/ru/all/...
+[2026-03-21 14:46:58] INFO: HTTP Request: GET https://habr.com/ru/all/ "HTTP/1.1 302 Found"
+[2026-03-21 14:46:58] INFO: HTTP Request: GET https://habr.com/ru/articles/ "HTTP/1.1 200 OK"
+[2026-03-21 14:46:58] INFO: 📄 Найдено статей: 10
+[2026-03-21 14:46:58] INFO: ✓ Изменений не обнаружено
+[2026-03-21 14:46:58] INFO: ⏱️  Время выполнения: 1.32 сек.
+[2026-03-21 14:46:58] INFO: ============================================================
+[2026-03-21 14:46:58] INFO: Job "MonitorApplication.scheduled_check (trigger: interval[0:10:00], next run at: 2026-03-21 14:56:57 +05)" executed successfully
+[2026-03-21 14:48:09] INFO: ============================================================
+[2026-03-21 14:48:09] INFO: 🤖 ЗАПУСК УМНОГО МОНИТОРИНГА HABR
+[2026-03-21 14:48:09] INFO: 📊 Интервал: каждые 10 минут
+[2026-03-21 14:48:09] INFO: 🌐 URL: https://habr.com/ru/all/
+[2026-03-21 14:48:09] INFO: 🧠 ИИ-анализ: ВКЛЮЧЕН
+[2026-03-21 14:48:09] INFO: ============================================================
+[2026-03-21 14:48:09] INFO: ============================================================
+[2026-03-21 14:48:09] INFO: 🔄 Умная проверка - 2026-03-21 14:48:09
+[2026-03-21 14:48:09] INFO: 🔍 Проверяю https://habr.com/ru/all/...
+[2026-03-21 14:48:10] INFO: HTTP Request: GET https://habr.com/ru/all/ "HTTP/1.1 302 Found"
+[2026-03-21 14:48:10] INFO: HTTP Request: GET https://habr.com/ru/articles/ "HTTP/1.1 200 OK"
+[2026-03-21 14:48:11] INFO: 📄 Найдено статей: 15
+[2026-03-21 14:48:11] ERROR: ❌ Ошибка: 'str' object has no attribute 'get'
+[2026-03-21 14:48:11] INFO: ============================================================
+[2026-03-21 14:48:11] INFO: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+[2026-03-21 14:48:11] INFO: Added job "SmartMonitorApp.scheduled_check" to job store "default"
+[2026-03-21 14:48:11] INFO: Scheduler started
+[2026-03-21 14:48:11] INFO: ⏰ Следующая проверка через 10 минут
+[2026-03-21 14:48:22] INFO: Scheduler has been shut down
+[2026-03-21 14:48:22] INFO: Scheduler has been shut down
+[2026-03-21 14:48:30] INFO: ============================================================
+[2026-03-21 14:48:30] INFO: 🤖 ЗАПУСК УМНОГО МОНИТОРИНГА HABR
+[2026-03-21 14:48:30] INFO: 📊 Интервал: каждые 10 минут
+[2026-03-21 14:48:30] INFO: 🌐 URL: https://habr.com/ru/all/
+[2026-03-21 14:48:30] INFO: 🧠 ИИ-анализ: ВКЛЮЧЕН
+[2026-03-21 14:48:30] INFO: ============================================================
+[2026-03-21 14:48:30] INFO: ============================================================
+[2026-03-21 14:48:30] INFO: 🔄 Умная проверка - 2026-03-21 14:48:30
+[2026-03-21 14:48:30] INFO: 🔍 Проверяю https://habr.com/ru/all/...
+[2026-03-21 14:48:31] INFO: HTTP Request: GET https://habr.com/ru/all/ "HTTP/1.1 302 Found"
+[2026-03-21 14:48:31] INFO: HTTP Request: GET https://habr.com/ru/articles/ "HTTP/1.1 200 OK"
+[2026-03-21 14:48:31] INFO: 📄 Найдено статей: 15
+[2026-03-21 14:48:31] ERROR: ❌ Ошибка: 'str' object has no attribute 'get'
+[2026-03-21 14:48:31] INFO: ============================================================
+[2026-03-21 14:48:31] INFO: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+[2026-03-21 14:48:31] INFO: Added job "SmartMonitorApp.scheduled_check" to job store "default"
+[2026-03-21 14:48:31] INFO: Scheduler started
+[2026-03-21 14:48:31] INFO: ⏰ Следующая проверка через 10 минут
+[2026-03-21 14:53:30] INFO: Scheduler has been shut down
+[2026-03-21 14:53:32] INFO: ✅ ИИ-анализ включен (OpenAI)
+[2026-03-21 14:53:32] INFO: ============================================================
+[2026-03-21 14:53:32] INFO: 🤖 ЗАПУСК УМНОГО МОНИТОРИНГА HABR
+[2026-03-21 14:53:32] INFO: 📊 Интервал: каждые 10 минут
+[2026-03-21 14:53:32] INFO: 🌐 URL: https://habr.com/ru/all/
+[2026-03-21 14:53:32] INFO: 🧠 ИИ-анализ: ВКЛЮЧЕН
+[2026-03-21 14:53:32] INFO: ============================================================
+[2026-03-21 14:53:32] INFO: ============================================================
+[2026-03-21 14:53:32] INFO: 🔄 Умная проверка - 2026-03-21 14:53:32
+[2026-03-21 14:53:32] INFO: 🔍 Проверяю https://habr.com/ru/all/...
+[2026-03-21 14:53:33] INFO: HTTP Request: GET https://habr.com/ru/all/ "HTTP/1.1 302 Found"
+[2026-03-21 14:53:33] INFO: HTTP Request: GET https://habr.com/ru/articles/ "HTTP/1.1 200 OK"
+[2026-03-21 14:53:33] INFO: 📄 Найдено статей: 15
+[2026-03-21 14:53:34] INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+[2026-03-21 14:53:34] ERROR: Ошибка при ИИ-анализе: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-aitun********************************SIuu. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}, 'status': 401}
+[2026-03-21 14:53:34] INFO: ✅ ИЗМЕНЕНИЯ ОБНАРУЖЕНЫ! Приоритет: высокий
+[2026-03-21 14:53:34] INFO: 📝 На сайте обнаружено 10 изменение(й)
+[2026-03-21 14:53:38] INFO: HTTP Request: POST https://api.telegram.org/bot8595773105:AAGRN9C2P_rLBjBXWd5XqmPYxsVEiFzmEUI/sendMessage "HTTP/1.1 200 OK"
+[2026-03-21 14:53:38] INFO: 📱 Уведомление отправлено в Telegram
+[2026-03-21 14:53:38] INFO: ⏱️  Время выполнения: 6.25 сек.
+[2026-03-21 14:53:38] INFO: 📊 Приоритет: высокий
+[2026-03-21 14:53:38] INFO: 💡 🔴 Изменения на Habr
+[2026-03-21 14:53:38] INFO: ============================================================
+[2026-03-21 14:53:38] INFO: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+[2026-03-21 14:53:38] INFO: Added job "SmartMonitorApp.scheduled_check" to job store "default"
+[2026-03-21 14:53:38] INFO: Scheduler started
+[2026-03-21 14:53:38] INFO: ⏰ Следующая проверка через 10 минут
+[2026-03-21 15:03:07] INFO: Scheduler has been shut down
